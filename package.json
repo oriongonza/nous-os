@@ -1,0 +1,19 @@
+{
+  "name": "nous-os",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "nous-os": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "bun run src/server/index.ts",
+    "dev": "bun --watch run src/server/index.ts"
+  },
+  "dependencies": {
+    "dbus-next": "^0.10.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}
